@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "New Water Purification Plant Inaugurated",
+    "date": "2025-09-22",
+    "category": "Development",
+    "summary": "The new facility aims to provide clean drinking water to over 5,000 households in the surrounding villages.",
+    "imageUrl": "https://via.placeholder.com/400x250"
+  },
+  {
+    "id": 2,
+    "title": "Scholarship Applications for Students Now Open",
+    "date": "2025-09-20",
+    "category": "Education",
+    "summary": "Eligible students can now apply for the annual educational scholarship program through the official portal.",
+    "imageUrl": "https://via.placeholder.com/400x250"
+  },
+  {
+    "id": 3,
+    "title": "Free Health Check-up Camp on October 5th",
+    "date": "2025-09-18",
+    "category": "Health",
+    "summary": "A free health camp will be organized at the community hall, offering check-ups and medical advice to all citizens.",
+    "imageUrl": "https://via.placeholder.com/400x250"
+  }
+]
